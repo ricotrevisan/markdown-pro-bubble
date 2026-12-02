@@ -5,7 +5,7 @@
   "description": "Runtime bundle for the Markdown Pro Bubble plugin",
   "main": "index.js",
   "engines": {
-    "node": "24.19.0"
+    "node": "24.23.0"
   },
   "scripts": {
     "build": "esbuild index.js --bundle --platform=browser --format=iife --minify --outfile=dist.js",
@@ -18,6 +18,6 @@
     "showdown-katex": "0.8.0"
   },
   "devDependencies": {
-    "esbuild": "0.25.12"
+    "esbuild": "0.28.2"
   }
 }
