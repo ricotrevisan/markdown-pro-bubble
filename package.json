@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": "24.19.0"
+    "node": "24.23.0"
   },
   "scripts": {
     "build:test": "npm --prefix lib run build",
@@ -12,7 +12,7 @@
     "test": "npm run test:contract && npm run test:browser"
   },
   "devDependencies": {
-    "@playwright/test": "1.58.2",
+    "@playwright/test": "1.65.2",
     "@rico/bubble-element-test-harness": "file:vendor/rico-bubble-element-test-harness-0.1.0.tgz",
     "highlight-styles": "npm:highlight.js@11.7.0",
     "katex-header": "npm:katex@0.16.9"
