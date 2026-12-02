@@ -47,7 +47,7 @@ test('headers load the lib runtime bundle, and fixture theme subset retains prod
   assert.equal(scripts.length, 1);
   assert.match(scripts[0], /^\/\/meta-q\.cdn\.bubble\.io\/f\d+x\d+\/[\w.-]+\.js$/);
   const runtime = JSON.parse(await read('lib/package.json')).dependencies;
-  assert.deepEqual(runtime, { 'highlight.js': '11.11.1', katex: '0.16.21', showdown: '2.1.0', 'showdown-katex': '0.8.0' });
+  assert.deepEqual(runtime, { 'highlight.js': '11.12.0', katex: '0.19.1', showdown: '2.1.0', 'showdown-katex': '0.8.0' });
   const entry = await read('lib/index.js');
   for (const global of ['hljs', 'showdown', 'showdownKatex', 'katex']) assert.match(entry, new RegExp(`window\\.${global} = `));
   const pkg = JSON.parse(await read('package.json')).devDependencies;

@@ -3,6 +3,10 @@
     "AAA": {
       "name": "dist.js",
       "url": "//meta-q.cdn.bubble.io/f1780515404463x610209362129781900/dist.js"
+    },
+    "AAB": {
+      "name": "markdown-pro-1.0.0-9e0176b3cbfc.js",
+      "url": "//meta-q.cdn.bubble.io/f1796246423298x554558150430528100/markdown-pro-1.0.0-9e0176b3cbfc.js"
     }
   },
   "dependencies": {
