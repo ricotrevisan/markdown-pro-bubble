@@ -12,7 +12,7 @@
     "test": "npm run test:contract && npm run test:browser"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@rico/bubble-element-test-harness": "file:vendor/rico-bubble-element-test-harness-0.1.0.tgz",
     "highlight-styles": "npm:highlight.js@11.7.0",
     "katex-header": "npm:katex@0.16.9"
